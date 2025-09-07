@@ -1,0 +1,714 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F7E30072E3DD19800CE6B8B /* ReceiptParser in Frameworks */ = {isa = PBXBuildFile; productRef = 1F7E30062E3DD19800CE6B8B /* ReceiptParser */; };
+		1F7E30092E3DD19800CE6B8B /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 1F7E30082E3DD19800CE6B8B /* RevenueCat */; };
+		1FF57BBB2E22CB1300CC57D0 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BBA2E22CB1300CC57D0 /* Auth */; };
+		1FF57BBD2E22CB1300CC57D0 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BBC2E22CB1300CC57D0 /* Functions */; };
+		1FF57BBF2E22CB1300CC57D0 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BBE2E22CB1300CC57D0 /* PostgREST */; };
+		1FF57BC12E22CB1300CC57D0 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BC02E22CB1300CC57D0 /* Realtime */; };
+		1FF57BC32E22CB1300CC57D0 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BC22E22CB1300CC57D0 /* Storage */; };
+		1FF57BC52E22CB1300CC57D0 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BC42E22CB1300CC57D0 /* Supabase */; };
+		1FF57BC82E22CB2800CC57D0 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BC72E22CB2800CC57D0 /* GoogleSignIn */; };
+		1FF57BCA2E22CB2800CC57D0 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1FF57BC92E22CB2800CC57D0 /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1FF57B872E22C97E00CC57D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FF57B712E22C97C00CC57D0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FF57B782E22C97C00CC57D0;
+			remoteInfo = HairStyl;
+		};
+		1FF57B912E22C97E00CC57D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1FF57B712E22C97C00CC57D0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FF57B782E22C97C00CC57D0;
+			remoteInfo = HairStyl;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1FF57B792E22C97C00CC57D0 /* HairStyl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HairStyl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FF57B862E22C97E00CC57D0 /* HairStylTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HairStylTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FF57B902E22C97E00CC57D0 /* HairStylUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HairStylUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1FF57BDC2E22D09700CC57D0 /* Exceptions for "HairStyl" folder in "HairStyl" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1FF57B782E22C97C00CC57D0 /* HairStyl */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1FF57B7B2E22C97C00CC57D0 /* HairStyl */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1FF57BDC2E22D09700CC57D0 /* Exceptions for "HairStyl" folder in "HairStyl" target */,
+			);
+			path = HairStyl;
+			sourceTree = "<group>";
+		};
+		1FF57B892E22C97E00CC57D0 /* HairStylTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HairStylTests;
+			sourceTree = "<group>";
+		};
+		1FF57B932E22C97E00CC57D0 /* HairStylUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HairStylUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1FF57B762E22C97C00CC57D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F7E30072E3DD19800CE6B8B /* ReceiptParser in Frameworks */,
+				1FF57BBF2E22CB1300CC57D0 /* PostgREST in Frameworks */,
+				1F7E30092E3DD19800CE6B8B /* RevenueCat in Frameworks */,
+				1FF57BBD2E22CB1300CC57D0 /* Functions in Frameworks */,
+				1FF57BC52E22CB1300CC57D0 /* Supabase in Frameworks */,
+				1FF57BCA2E22CB2800CC57D0 /* GoogleSignInSwift in Frameworks */,
+				1FF57BBB2E22CB1300CC57D0 /* Auth in Frameworks */,
+				1FF57BC32E22CB1300CC57D0 /* Storage in Frameworks */,
+				1FF57BC12E22CB1300CC57D0 /* Realtime in Frameworks */,
+				1FF57BC82E22CB2800CC57D0 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B832E22C97E00CC57D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B8D2E22C97E00CC57D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1FF57B702E22C97C00CC57D0 = {
+			isa = PBXGroup;
+			children = (
+				1FF57B7B2E22C97C00CC57D0 /* HairStyl */,
+				1FF57B892E22C97E00CC57D0 /* HairStylTests */,
+				1FF57B932E22C97E00CC57D0 /* HairStylUITests */,
+				1FF57B7A2E22C97C00CC57D0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1FF57B7A2E22C97C00CC57D0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FF57B792E22C97C00CC57D0 /* HairStyl.app */,
+				1FF57B862E22C97E00CC57D0 /* HairStylTests.xctest */,
+				1FF57B902E22C97E00CC57D0 /* HairStylUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FF57B782E22C97C00CC57D0 /* HairStyl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FF57B9A2E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStyl" */;
+			buildPhases = (
+				1FF57B752E22C97C00CC57D0 /* Sources */,
+				1FF57B762E22C97C00CC57D0 /* Frameworks */,
+				1FF57B772E22C97C00CC57D0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1FF57B7B2E22C97C00CC57D0 /* HairStyl */,
+			);
+			name = HairStyl;
+			packageProductDependencies = (
+				1FF57BBA2E22CB1300CC57D0 /* Auth */,
+				1FF57BBC2E22CB1300CC57D0 /* Functions */,
+				1FF57BBE2E22CB1300CC57D0 /* PostgREST */,
+				1FF57BC02E22CB1300CC57D0 /* Realtime */,
+				1FF57BC22E22CB1300CC57D0 /* Storage */,
+				1FF57BC42E22CB1300CC57D0 /* Supabase */,
+				1FF57BC72E22CB2800CC57D0 /* GoogleSignIn */,
+				1FF57BC92E22CB2800CC57D0 /* GoogleSignInSwift */,
+				1F7E30062E3DD19800CE6B8B /* ReceiptParser */,
+				1F7E30082E3DD19800CE6B8B /* RevenueCat */,
+			);
+			productName = HairStyl;
+			productReference = 1FF57B792E22C97C00CC57D0 /* HairStyl.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1FF57B852E22C97E00CC57D0 /* HairStylTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FF57B9D2E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStylTests" */;
+			buildPhases = (
+				1FF57B822E22C97E00CC57D0 /* Sources */,
+				1FF57B832E22C97E00CC57D0 /* Frameworks */,
+				1FF57B842E22C97E00CC57D0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FF57B882E22C97E00CC57D0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1FF57B892E22C97E00CC57D0 /* HairStylTests */,
+			);
+			name = HairStylTests;
+			packageProductDependencies = (
+			);
+			productName = HairStylTests;
+			productReference = 1FF57B862E22C97E00CC57D0 /* HairStylTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1FF57B8F2E22C97E00CC57D0 /* HairStylUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FF57BA02E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStylUITests" */;
+			buildPhases = (
+				1FF57B8C2E22C97E00CC57D0 /* Sources */,
+				1FF57B8D2E22C97E00CC57D0 /* Frameworks */,
+				1FF57B8E2E22C97E00CC57D0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FF57B922E22C97E00CC57D0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1FF57B932E22C97E00CC57D0 /* HairStylUITests */,
+			);
+			name = HairStylUITests;
+			packageProductDependencies = (
+			);
+			productName = HairStylUITests;
+			productReference = 1FF57B902E22C97E00CC57D0 /* HairStylUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FF57B712E22C97C00CC57D0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					1FF57B782E22C97C00CC57D0 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					1FF57B852E22C97E00CC57D0 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 1FF57B782E22C97C00CC57D0;
+					};
+					1FF57B8F2E22C97E00CC57D0 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 1FF57B782E22C97C00CC57D0;
+					};
+				};
+			};
+			buildConfigurationList = 1FF57B742E22C97C00CC57D0 /* Build configuration list for PBXProject "HairStyl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1FF57B702E22C97C00CC57D0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				1FF57BC62E22CB2800CC57D0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				1F7E30052E3DD19800CE6B8B /* XCRemoteSwiftPackageReference "purchases-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1FF57B7A2E22C97C00CC57D0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1FF57B782E22C97C00CC57D0 /* HairStyl */,
+				1FF57B852E22C97E00CC57D0 /* HairStylTests */,
+				1FF57B8F2E22C97E00CC57D0 /* HairStylUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1FF57B772E22C97C00CC57D0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B842E22C97E00CC57D0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B8E2E22C97E00CC57D0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1FF57B752E22C97C00CC57D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B822E22C97E00CC57D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FF57B8C2E22C97E00CC57D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1FF57B882E22C97E00CC57D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1FF57B782E22C97C00CC57D0 /* HairStyl */;
+			targetProxy = 1FF57B872E22C97E00CC57D0 /* PBXContainerItemProxy */;
+		};
+		1FF57B922E22C97E00CC57D0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1FF57B782E22C97C00CC57D0 /* HairStyl */;
+			targetProxy = 1FF57B912E22C97E00CC57D0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1FF57B982E22C97E00CC57D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1FF57B992E22C97E00CC57D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1FF57B9B2E22C97E00CC57D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HairStyl/HairStyl.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/HairStyl/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = HAIRSTYL;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "HairStyl needs access to your camera to scan and analyze your hair, eyebrows, and beard for personalized recommendations.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "HairStyl needs access to your photo library to select existing photos for hair analysis and comparison.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.01;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vengeanceintelligence.hairstyl;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1FF57B9C2E22C97E00CC57D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HairStyl/HairStyl.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/HairStyl/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = HAIRSTYL;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSCameraUsageDescription = "HairStyl needs access to your camera to scan and analyze your hair, eyebrows, and beard for personalized recommendations.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "HairStyl needs access to your photo library to select existing photos for hair analysis and comparison.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.01;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vengeanceintelligence.hairstyl;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1FF57B9E2E22C97E00CC57D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = VengeanceIntelligence.HairStylTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HairStyl.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HairStyl";
+			};
+			name = Debug;
+		};
+		1FF57B9F2E22C97E00CC57D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = VengeanceIntelligence.HairStylTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HairStyl.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HairStyl";
+			};
+			name = Release;
+		};
+		1FF57BA12E22C97E00CC57D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = VengeanceIntelligence.HairStylUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HairStyl;
+			};
+			name = Debug;
+		};
+		1FF57BA22E22C97E00CC57D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B622PWY7X9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = VengeanceIntelligence.HairStylUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HairStyl;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1FF57B742E22C97C00CC57D0 /* Build configuration list for PBXProject "HairStyl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FF57B982E22C97E00CC57D0 /* Debug */,
+				1FF57B992E22C97E00CC57D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FF57B9A2E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStyl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FF57B9B2E22C97E00CC57D0 /* Debug */,
+				1FF57B9C2E22C97E00CC57D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FF57B9D2E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStylTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FF57B9E2E22C97E00CC57D0 /* Debug */,
+				1FF57B9F2E22C97E00CC57D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FF57BA02E22C97E00CC57D0 /* Build configuration list for PBXNativeTarget "HairStylUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1FF57BA12E22C97E00CC57D0 /* Debug */,
+				1FF57BA22E22C97E00CC57D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1F7E30052E3DD19800CE6B8B /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.34.0;
+			};
+		};
+		1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+		1FF57BC62E22CB2800CC57D0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F7E30062E3DD19800CE6B8B /* ReceiptParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F7E30052E3DD19800CE6B8B /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = ReceiptParser;
+		};
+		1F7E30082E3DD19800CE6B8B /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F7E30052E3DD19800CE6B8B /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+		1FF57BBA2E22CB1300CC57D0 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		1FF57BBC2E22CB1300CC57D0 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		1FF57BBE2E22CB1300CC57D0 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		1FF57BC02E22CB1300CC57D0 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		1FF57BC22E22CB1300CC57D0 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		1FF57BC42E22CB1300CC57D0 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BB92E22CB1300CC57D0 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		1FF57BC72E22CB2800CC57D0 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BC62E22CB2800CC57D0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		1FF57BC92E22CB2800CC57D0 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1FF57BC62E22CB2800CC57D0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1FF57B712E22C97C00CC57D0 /* Project object */;
+}
